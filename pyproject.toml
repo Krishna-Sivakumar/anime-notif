@@ -1,0 +1,12 @@
+[project]
+name = "anime-notif"
+version = "0.1.0"
+description = "Fetches the latest episode of a bunch of anime from MyAnimeList, and sends a MacOS notification when it finds something new."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "macos-notifications>=0.2.1",
+    "markdown-it-py>=4.2.0",
+    "requests>=2.34.2",
+]
