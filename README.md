@@ -4,6 +4,7 @@ Fetches the latest episode of a bunch of anime from MyAnimeList, and sends a Mac
 The list needs to be provided through a Markdown file.
 
 > **Why do I need to pass in a markdown file?**
+> 
 > This was meant to read a file from my Obsidian vault and then run a background job based on that.
 > You are free to replace the call to `parse_markdown` with a YAML parser instead. 
 
